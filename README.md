@@ -304,10 +304,3 @@ I'm interested in building intelligent applications and exploring the intersecti
 - FinTech and Quantitative Technologies
 
 I enjoy transforming ideas into practical applications through experimentation, problem-solving, and continuous learning.
-
-
-\<p align="center">
-&#x20; Designed and developed by \<strong>Balaji A\</strong>
-&#x20; \<br>
-&#x20; Building meaningful digital experiences through technology and creativity.
-\</p>
