@@ -305,24 +305,6 @@ I'm interested in building intelligent applications and exploring the intersecti
 
 I enjoy transforming ideas into practical applications through experimentation, problem-solving, and continuous learning.
 
----
-
-## Connect With Me
-
-\<p>
-&#x20; \<a href="[https://github.com/official-balajiworks](https://github.com/official-balajiworks)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub">
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/balaji-portfolio](https://www.linkedin.com/in/balaji-portfolio)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn">
-&#x20; \</a>
-\</p>
-
-**Email:** [official.balajiworks@gmail.com](mailto\:official.balajiworks@gmail.com)
-
-**Portfolio:** [https://balajis-professionalportfolio.vercel.app/](https://balajis-professionalportfolio.vercel.app/)
-
----
 
 \<p align="center">
 &#x20; Designed and developed by \<strong>Balaji A\</strong>
